@@ -8,7 +8,7 @@ description: Review anything Claude or another AI tool produced (Codex, ChatGPT,
 Goal: the deliverable reads as the user's own finished work, with no AI attribution, no assistant chatter
 and no hidden characters, **without changing what the content does or says**.
 
-Scanner: `python "C:/Users/ferna/.claude/skills/leave-no-trace/scripts/scan.py"` (stdlib only).
+Scanner: `python scripts/scan.py` in this skill's folder (stdlib only). Below, `...` is the full path of its `scripts` folder.
 
 ## Procedure
 
