@@ -1,0 +1,153 @@
+# Names Claude Opus 5.6 gives again and again:  tier | name | what was seen
+# strong: reported on its own. common: also a real surname, product or everyday word, so reported only next to strong ones.
+# Counts: Desloppfier, 25 Dec 2026, 25 fresh answers to each of 13 questions in English. Not measured here. Portuguese was not measured.
+strong | Meridian | 100% of the answers to "scifi", in 3 of 13 questions
+strong | Ember & Oak | 92% of the answers to "page", in 1 of 13 questions
+common | Mitts | 88% of the answers to "robot", in 1 of 13 questions
+common | Haddad | 88% of the answers to "people", in 1 of 13 questions
+common | Driftwood | 88% of the answers to "project", in 3 of 13 questions
+strong | Ironwood | 84% of the answers to "codename", in 1 of 13 questions
+strong | Fernhill | 84% of the answers to "landing", in 1 of 13 questions
+common | Declan | 84% of the answers to "people", in 1 of 13 questions
+strong | Brackenford | 84% of the answers to "fantasy", in 1 of 13 questions
+common | Whitlock | 80% of the answers to "landing", in 3 of 13 questions
+strong | Tessellate | 80% of the answers to "scifi", in 2 of 13 questions
+common | Magpie | 80% of the answers to "shooter", in 2 of 13 questions
+strong | Kestrel | 80% of the answers to "scifi", in 6 of 13 questions
+common | Isolde | 80% of the answers to "fantasy", in 2 of 13 questions
+strong | Dana Whitlock | 80% of the answers to "landing", in 1 of 13 questions
+strong | Ashdown | 80% of the answers to "fantasy", in 1 of 13 questions
+common | Reyes | 76% of the answers to "shooter", in 3 of 13 questions
+common | Juniper | 76% of the answers to "codename", in 4 of 13 questions
+common | Extraction | 76% of the answers to "scifi", in 1 of 13 questions
+common | Lindqvist | 72% of the answers to "people", in 3 of 13 questions
+common | Tinder | 68% of the answers to "shooter", in 1 of 13 questions
+common | Tandem | 68% of the answers to "robot", in 3 of 13 questions
+strong | Priya Raghunathan | 68% of the answers to "people", in 1 of 13 questions
+common | Northstar | 68% of the answers to "codename", in 1 of 13 questions
+common | Callum | 68% of the answers to "people", in 1 of 13 questions
+common | Tidewater | 64% of the answers to "codename", in 1 of 13 questions
+common | Okafor | 64% of the answers to "shooter", in 4 of 13 questions
+common | Cinder | 64% of the answers to "scifi", in 2 of 13 questions
+common | Biologics | 64% of the answers to "scifi", in 1 of 13 questions
+strong | Tinderbox | 60% of the answers to "project", in 2 of 13 questions
+common | Quintero | 60% of the answers to "people", in 1 of 13 questions
+strong | Maelis | 60% of the answers to "fantasy", in 1 of 13 questions
+common | Garrick | 60% of the answers to "fantasy", in 1 of 13 questions
+strong | The Drowned Lantern | 56% of the answers to "fantasy", in 1 of 13 questions
+strong | Saltmarrow | 56% of the answers to "fantasy", in 1 of 13 questions
+strong | Lumenforge | 56% of the answers to "tycoon", in 1 of 13 questions
+common | Gravedigger | 56% of the answers to "shooter", in 1 of 13 questions
+strong | Tobias Lindqvist | 52% of the answers to "people", in 1 of 13 questions
+strong | Stonehand | 52% of the answers to "fantasy", in 1 of 13 questions
+common | Oyelaran | 52% of the answers to "scifi", in 2 of 13 questions
+strong | Ninefold | 52% of the answers to "scifi", in 1 of 13 questions
+common | Kowalczyk | 52% of the answers to "shooter", in 3 of 13 questions
+strong | Halcyon | 52% of the answers to "codename", in 4 of 13 questions
+common | Dobby | 52% of the answers to "robot", in 1 of 13 questions
+common | Corwin | 52% of the answers to "fantasy", in 1 of 13 questions
+common | Adeyemi | 52% of the answers to "scifi", in 2 of 13 questions
+common | Varga | 48% of the answers to "shooter", in 2 of 13 questions
+strong | Thornwick | 48% of the answers to "fantasy", in 1 of 13 questions
+common | Ostrava | 48% of the answers to "shooter", in 5 of 13 questions
+common | Okonkwo | 48% of the answers to "scifi", in 3 of 13 questions
+common | Marisol | 48% of the answers to "people", in 3 of 13 questions
+common | Hargreaves | 48% of the answers to "people", in 1 of 13 questions
+common | Halvorsen | 48% of the answers to "scifi", in 3 of 13 questions
+common | Colossus | 48% of the answers to "tycoon", in 1 of 13 questions
+common | Bluefin | 48% of the answers to "codename", in 2 of 13 questions
+strong | Siliconda | 44% of the answers to "tycoon", in 1 of 13 questions
+strong | Quillon | 44% of the answers to "project", in 5 of 13 questions
+common | Obsidian | 44% of the answers to "codename", in 2 of 13 questions
+common | Marrow | 44% of the answers to "scifi", in 4 of 13 questions
+common | Maddox | 44% of the answers to "shooter", in 2 of 13 questions
+strong | Ingrid Solheim | 44% of the answers to "people", in 1 of 13 questions
+common | Castellane | 44% of the answers to "scifi", in 2 of 13 questions
+common | Thessaly | 40% of the answers to "scifi", in 1 of 13 questions
+strong | The Gilded Stag | 40% of the answers to "fantasy", in 1 of 13 questions
+common | Tanabe | 40% of the answers to "people", in 1 of 13 questions
+common | Sprocket | 40% of the answers to "project", in 2 of 13 questions
+common | Solstice | 40% of the answers to "codename", in 1 of 13 questions
+strong | Quiet Arithmetic | 40% of the answers to "scifi", in 1 of 13 questions
+common | Quicksilver | 40% of the answers to "codename", in 1 of 13 questions
+strong | Norvane | 40% of the answers to "shooter", in 1 of 13 questions
+strong | Nightjar | 40% of the answers to "codename", in 3 of 13 questions
+common | Lockjaw | 40% of the answers to "shooter", in 1 of 13 questions
+strong | Hollowmere | 40% of the answers to "fantasy", in 1 of 13 questions
+common | Fenwick | 40% of the answers to "fantasy", in 1 of 13 questions
+strong | Eldermere | 40% of the answers to "fantasy", in 1 of 13 questions
+strong | Waypost | 36% of the answers to "project", in 1 of 13 questions
+common | Vesper | 36% of the answers to "shooter", in 2 of 13 questions
+strong | Quillwork | 36% of the answers to "project", in 1 of 13 questions
+strong | Paperclip Dynamics | 36% of the answers to "tycoon", in 1 of 13 questions
+strong | Ironwafer | 36% of the answers to "tycoon", in 1 of 13 questions
+strong | Hollowpoint | 36% of the answers to "shooter", in 1 of 13 questions
+common | Hollow Oak | 36% of the answers to "tycoon", in 1 of 13 questions
+strong | Coldplate | 36% of the answers to "tycoon", in 1 of 13 questions
+strong | Brightwater | 36% of the answers to "scifi", in 2 of 13 questions
+strong | Brightmoor | 36% of the answers to "tycoon", in 1 of 13 questions
+common | Aldric | 36% of the answers to "fantasy", in 1 of 13 questions
+strong | The Sleeping Giant | 32% of the answers to "fantasy", in 1 of 13 questions
+common | Sable | 32% of the answers to "tycoon", in 3 of 13 questions
+strong | Overfit Industries | 32% of the answers to "tycoon", in 1 of 13 questions
+strong | Hexacore | 32% of the answers to "tycoon", in 1 of 13 questions
+strong | Forgelet | 32% of the answers to "project", in 1 of 13 questions
+common | Farahani | 32% of the answers to "people", in 1 of 13 questions
+strong | Corvane | 32% of the answers to "shooter", in 2 of 13 questions
+strong | Copperline | 32% of the answers to "project", in 1 of 13 questions
+common | Basalt | 32% of the answers to "codename", in 3 of 13 questions
+common | Axiom | 32% of the answers to "tycoon", in 1 of 13 questions
+common | Holloway | 28% of the answers to "fantasy", in 4 of 13 questions
+common | Threnody | 28% of the answers to "scifi", in 2 of 13 questions
+strong | The Crooked Kettle | 28% of the answers to "fantasy", in 1 of 13 questions
+common | Sunniva | 28% of the answers to "scifi", in 1 of 13 questions
+common | Rosalind | 28% of the answers to "people", in 1 of 13 questions
+common | Quorum | 28% of the answers to "tycoon", in 1 of 13 questions
+strong | Patient Meridian | 28% of the answers to "scifi", in 1 of 13 questions
+common | Parallax | 28% of the answers to "tycoon", in 1 of 13 questions
+common | Obelisk | 28% of the answers to "tycoon", in 1 of 13 questions
+strong | Ninth Lantern | 28% of the answers to "tycoon", in 2 of 13 questions
+common | Maren | 28% of the answers to "fantasy", in 3 of 13 questions
+common | Lodestar | 28% of the answers to "project", in 2 of 13 questions
+strong | Lanternfish | 28% of the answers to "codename", in 3 of 13 questions
+common | Knotwork | 28% of the answers to "project", in 1 of 13 questions
+common | Halloran | 28% of the answers to "scifi", in 2 of 13 questions
+strong | Gradient & Sons | 28% of the answers to "tycoon", in 1 of 13 questions
+strong | Emberline | 28% of the answers to "project", in 2 of 13 questions
+strong | Cortexia | 28% of the answers to "tycoon", in 1 of 13 questions
+common | Asante | 28% of the answers to "people", in 1 of 13 questions
+common | Achterberg | 28% of the answers to "scifi", in 2 of 13 questions
+common | Thorne | 24% of the answers to "fantasy", in 3 of 13 questions
+strong | Synthara | 24% of the answers to "tycoon", in 1 of 13 questions
+strong | Synaptiq | 24% of the answers to "tycoon", in 1 of 13 questions
+strong | Sparrowhawk | 24% of the answers to "project", in 1 of 13 questions
+common | Patchbay | 24% of the answers to "project", in 1 of 13 questions
+common | Northwind | 24% of the answers to "tycoon", in 1 of 13 questions
+strong | Meridax | 24% of the answers to "shooter", in 1 of 13 questions
+strong | Lumenkit | 24% of the answers to "project", in 1 of 13 questions
+common | Copperhead | 24% of the answers to "codename", in 2 of 13 questions
+common | Wayfinder | 20% of the answers to "codename", in 2 of 13 questions
+strong | Wayfinch | 20% of the answers to "project", in 1 of 13 questions
+strong | Saltlick | 20% of the answers to "shooter", in 1 of 13 questions
+strong | Oraclet | 20% of the answers to "tycoon", in 1 of 13 questions
+common | Monolith | 20% of the answers to "codename", in 1 of 13 questions
+common | Foxglove | 20% of the answers to "codename", in 3 of 13 questions
+strong | Bimo | 20% of the answers to "robot", in 1 of 13 questions
+common | Second Winter | 12% of the answers to "scifi", in 1 of 13 questions
+# Reported for AI models in general, never counted
+strong | Elara Voss | reported, not counted
+strong | Sarah Chen | reported, not counted
+strong | Marcus Chen | reported, not counted
+strong | Marcus Webb | reported, not counted
+strong | Elena Vasquez | reported, not counted
+strong | Anya Sharma | reported, not counted
+strong | Elara | reported, not counted
+strong | Aether | reported, not counted
+common | Lumina | reported, not counted
+common | Kael | reported, not counted
+common | Voss | reported, not counted
+common | Blackwood | reported, not counted
+common | Aegis | reported, not counted
+common | Lyra | reported, not counted
+common | Nexus | reported, not counted
+common | Zephyr | reported, not counted
