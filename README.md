@@ -23,7 +23,7 @@ código ficam como estão. Lê Word, PowerPoint e Excel, mas não os altera. Nã
 ## Limites
 
 - Um nome repetido é um hábito, não prova de que uma IA escreveu o texto. Não use a skill para acusar ninguém.
-- A lista de nomes foi medida no Claude, com perguntas em inglês, pelo projeto Desloppfier.
+- A lista de nomes foi medida no Claude, com 325 respostas a 13 perguntas em inglês (dezembro de 2026).
 - Se uma escola, revista ou empresa exige declarar o uso de IA, mantenha a declaração.
 
 ## Instalação

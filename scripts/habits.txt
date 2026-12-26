@@ -1,6 +1,6 @@
 # Names Claude Opus 5.6 gives again and again:  tier | name | what was seen
 # strong: reported on its own. common: also a real surname, product or everyday word, so reported only next to strong ones.
-# Counts: Desloppfier, 25 Dec 2026, 25 fresh answers to each of 13 questions in English. Not measured here. Portuguese was not measured.
+# Counted on 25 Dec 2026: 25 fresh answers to each of 13 questions in English. Portuguese was not measured.
 strong | Meridian | 100% of the answers to "scifi", in 3 of 13 questions
 strong | Ember & Oak | 92% of the answers to "page", in 1 of 13 questions
 common | Mitts | 88% of the answers to "robot", in 1 of 13 questions

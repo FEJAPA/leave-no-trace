@@ -50,7 +50,7 @@ Scanner: `python scripts/scan.py` in this skill's folder (stdlib only). Below, `
    - Do not take the replacement from your first ideas: they are the next names on the same list. Start from something of the
      user's own (a street, a receipt, a plain description of what the thing does), offer 5 to 10, and search the web for the
      finalists. In a cast, leave some names dull and let some share an origin.
-   - A hit is a habit, never proof of who wrote something. The counts in `habits.txt` are from Desloppfier (December 2026, Opus 5.6,
+   - A hit is a habit, never proof of who wrote something. The counts in `habits.txt` are from December 2026 (Opus 5.6,
      questions in English); names in Portuguese were not measured.
 7. **Report** what you removed (file:line and kind), what you kept on purpose, and anything left for the user.
 
