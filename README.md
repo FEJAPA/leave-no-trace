@@ -29,7 +29,7 @@ código ficam como estão. Lê Word, PowerPoint e Excel, mas não os altera. Nã
 ## Instalação
 
 ```bash
-git clone https://github.com/FEJAPA/leave-no-trace ~/.claude/skills/leave-no-trace
+git clone https://github.com/FEJAPA/leave-no-trace "$HOME/.claude/skills/leave-no-trace"
 ```
 
 Só precisa do Python 3.9 ou mais novo, sem instalar pacotes. Numa sessão nova do Claude Code, peça "tire os rastros de
