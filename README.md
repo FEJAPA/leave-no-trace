@@ -36,10 +36,13 @@ Só precisa do Python 3.9 ou mais novo, sem instalar pacotes. Numa sessão nova 
 IA destes arquivos" ou digite `/leave-no-trace`. Também dá para usar direto:
 
 ```bash
-python scripts/scan.py pasta/             # só mostra
-python scripts/scan.py pasta/ --fix       # remove o que é certo
-python scripts/scan.py --git origin/main..HEAD
-python scripts/habits.py pasta/
+S="$HOME/.claude/skills/leave-no-trace/scripts"    # no PowerShell: $S="$HOME/..."
+python "$S/scan.py" pasta/             # só mostra
+python "$S/scan.py" pasta/ --fix       # remove o que é certo
+python "$S/scan.py" --git origin/main..HEAD
+python "$S/habits.py" pasta/
 ```
 
-Testes: `python -B -m unittest discover tests`.
+Rode na pasta do seu projeto: o `--git` lê os commits do repositório em que você está.
+
+Testes, dentro da pasta da skill: `python -B -m unittest discover tests`.
